@@ -1,0 +1,2 @@
+Search engines use inverted index. 
+Indexing improves search speed and efficiency.
